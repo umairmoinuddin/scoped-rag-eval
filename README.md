@@ -1,6 +1,8 @@
-# Scoped retrieval for enterprise policies
+# Tenant-aware retrieval for enterprise policies
 
-Two organizations use the same policy names but reimburse different amounts. Can a search assistant answer a paraphrase without exposing the other organization's policies?
+Atlas reimburses 120 credits for a rail ticket. Cedar reimburses 300. I filter by tenant, revision and role before ranking so that another organization’s policies cannot influence the answer.
+
+On [16 synthetic questions](cases.json), adding five vocabulary mappings recovered three missed answers. Both versions withheld answers in all seven cases that required abstention. The [retriever](retrieval.py) returns a quoted passage and its revision.
 
 ## Quick start
 
@@ -37,6 +39,6 @@ Compute the corpus statistics after filtering so another tenant's records cannot
 
 For deployment, bind identity server-side, enforce tenant scope at storage, test revocation under a real identity and compare a semantic retriever against this baseline on held-out questions. Keep the revision check at answer time. The [recorded output](results.json) is consumed by model-release-review. The tests also check that this snapshot matches the executable evaluator.
 
-## Provenance
+## Project notes
 
-Independent, AI-assisted portfolio prototype inspired by the **Build and Deploy an Enterprise RAG** topic in Krish Naik Academy. All examples are synthetic. The implementation contains no downloaded course code, customer records or employer assets.
+An independent, AI-assisted prototype by [Umair Moinuddin](https://github.com/umairmoinuddin) using synthetic data. [Implementation background](ORIGIN.md)
