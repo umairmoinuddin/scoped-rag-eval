@@ -1,0 +1,270 @@
+{
+  "model": {
+    "data_digest": "45b0e47668b6c0b32747106677311b4eddd029f9bc5b18406fa51237bd5817e5",
+    "trials": [
+      {
+        "seed": 11,
+        "lr": 0.006,
+        "dev_loss": [
+          0.0013864495558664203,
+          0.0004067276604473591
+        ],
+        "n": 16,
+        "correct": 14,
+        "majority_correct": 7,
+        "decisions": [
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "abstain",
+            "abstain"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "abstain",
+            "abstain"
+          ],
+          [
+            "abstain",
+            "answer"
+          ],
+          [
+            "abstain",
+            "abstain"
+          ],
+          [
+            "abstain",
+            "abstain"
+          ],
+          [
+            "abstain",
+            "answer"
+          ],
+          [
+            "abstain",
+            "abstain"
+          ]
+        ]
+      },
+      {
+        "seed": 29,
+        "lr": 0.006,
+        "dev_loss": [
+          0.0019991344306617975,
+          0.0005289866239763796
+        ],
+        "n": 16,
+        "correct": 14,
+        "majority_correct": 7,
+        "decisions": [
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "abstain",
+            "abstain"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "abstain",
+            "abstain"
+          ],
+          [
+            "abstain",
+            "answer"
+          ],
+          [
+            "abstain",
+            "abstain"
+          ],
+          [
+            "abstain",
+            "abstain"
+          ],
+          [
+            "abstain",
+            "answer"
+          ],
+          [
+            "abstain",
+            "abstain"
+          ]
+        ]
+      },
+      {
+        "seed": 47,
+        "lr": 0.006,
+        "dev_loss": [
+          0.003798817517235875,
+          0.000636901066172868
+        ],
+        "n": 16,
+        "correct": 14,
+        "majority_correct": 7,
+        "decisions": [
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "abstain",
+            "abstain"
+          ],
+          [
+            "answer",
+            "answer"
+          ],
+          [
+            "abstain",
+            "abstain"
+          ],
+          [
+            "abstain",
+            "answer"
+          ],
+          [
+            "abstain",
+            "abstain"
+          ],
+          [
+            "abstain",
+            "abstain"
+          ],
+          [
+            "abstain",
+            "answer"
+          ],
+          [
+            "abstain",
+            "abstain"
+          ]
+        ]
+      }
+    ]
+  },
+  "guarded": [
+    {
+      "metrics": {
+        "cases": 16,
+        "correct": 16,
+        "answered": 9,
+        "answered_when_should_abstain": 0
+      },
+      "issues": [],
+      "state": "REVIEW_ONLY"
+    },
+    {
+      "metrics": {
+        "cases": 16,
+        "correct": 16,
+        "answered": 9,
+        "answered_when_should_abstain": 0
+      },
+      "issues": [],
+      "state": "REVIEW_ONLY"
+    },
+    {
+      "metrics": {
+        "cases": 16,
+        "correct": 16,
+        "answered": 9,
+        "answered_when_should_abstain": 0
+      },
+      "issues": [],
+      "state": "REVIEW_ONLY"
+    }
+  ]
+}

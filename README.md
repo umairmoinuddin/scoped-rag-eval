@@ -1,4 +1,10 @@
-# Tenant-aware retrieval for enterprise policies
+# Selective prediction and abstention in tenant-scoped RAG
+
+**When should a retrieval assistant withhold an answer?** A learned classifier answered two ambiguous questions in every run. Requiring the existing retriever to confirm an eligible passage prevented both errors on the 16-case fixture.
+
+[Research design and findings](RESEARCH.md) · [Recorded results](research-results.json) · [Experiment code](research_guard.py)
+
+## Tenant-aware retrieval for enterprise policies
 
 Atlas reimburses 120 credits for a rail ticket. Cedar reimburses 300. I filter by tenant, revision and role before ranking so that another organization’s policies cannot influence the answer.
 
