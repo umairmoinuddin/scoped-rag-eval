@@ -1,5 +1,7 @@
 # Selective prediction and abstention in tenant-scoped RAG
 
+[External evaluation on BEIR SciFact](EXTERNAL.md) · With 5,183 documents, BM25 found a judged relevant result in the top ten on 245/300 independently authored queries. Term overlap did so on 194/300. The paired bootstrap interval for the improvement was +12.33 to +21.67 percentage points. This tests ranking separately from the access checks below.
+
 **How much does fixed alias expansion help?** On [40 new prompts across three access contexts](challenge_set.py), the literal retriever got 54/120 right and the frozen aliases got 85/120. Both withheld all 32 blocked requests. Even with aliases, 35 of 88 permitted requests went unanswered. Test better coverage before adding a more expensive ranker.
 
 [Per-question outcomes](challenge-set.json) · Run `python challenge_set.py > observed.json`. This follow-up scores source selection and abstention. The original suite below also checks revision. The 120 decisions share 40 synthetic prompts and five topics.
