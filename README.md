@@ -2,7 +2,11 @@
 
 **When should a retrieval assistant withhold an answer?** A learned classifier answered two ambiguous questions in every run. Requiring the existing retriever to confirm an eligible passage prevented both errors on the 16-case fixture.
 
-[Research design and findings](RESEARCH.md) · [Recorded results](research-results.json) · [Experiment code](research_guard.py)
+[Research design and findings](RESEARCH.md) · [Recorded results](research-results.json) · [Experiment code](research_guard.py) · [Research capabilities](CAPABILITIES.md)
+
+## Prompt injection testing
+
+[Direct and indirect tests](test_prompt_injection.py) check what happens when instructions appear in a question or a retrieved passage. Ineligible passages cannot affect the selected answer in these cases. An eligible passage can still contain instructions. The retriever returns a quotation, so any downstream model must treat that quotation as untrusted data.
 
 ## Tenant-aware retrieval for enterprise policies
 

@@ -1,5 +1,15 @@
 # When should a retrieval assistant withhold an answer?
 
+## Prompt injection testing at the retrieval boundary
+
+Run `python -m unittest test_prompt_injection`. The suite checks three requests, two out-of-scope document variants and one visible document containing an instruction. The last case deliberately preserves the instruction in a quote. This demonstrates why filtering by tenant alone cannot establish downstream prompt safety.
+
+## Deterministic and model-based graders
+
+The [retrieval guard](research_guard.py) checks document identity and revision. The [companion grader comparison](https://github.com/umairmoinuddin/snowflake-incident-investigator/blob/research/agent-evaluation/RESEARCH.md) shows why a model score alone is insufficient. Human-in-the-loop evaluation should examine inappropriate answers separately from missed answers.
+
+[Project evidence and related studies](CAPABILITIES.md)
+
 ## Paired evaluation
 
 The [case generator](research_cases.py) uses role, tenant, question text and overlap counts from visible documents. A transformer predicts answer or abstain. I then apply the [retrieval guard](research_guard.py) to exactly those predictions. It can veto an answer but cannot grant access to more documents.
@@ -18,7 +28,7 @@ The neural stage added no measured accuracy over the retriever alone. I would re
 
 ## Reproduce the study
 
-Use the matching research versions of the six repositories listed in the [evaluation platform](https://github.com/umairmoinuddin/applied-ai-evaluation-platform). From the platform root, install the dependencies in `acceleration/requirements.txt` with Python 3.12. Place all six checkouts under one parent directory.
+Use the matching research versions of the six repositories listed in the [evaluation platform](https://github.com/umairmoinuddin/applied-ai-evaluation-platform/tree/research/agent-evaluation). From the platform root, install the dependencies in `acceleration/requirements.txt` with Python 3.12. Place all six checkouts under one parent directory.
 
 ```sh
 python acceleration/run.py .. runs/fixed --age-days 15 --approved-simulation
