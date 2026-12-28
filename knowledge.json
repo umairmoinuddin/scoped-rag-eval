@@ -1,0 +1,10 @@
+[
+ ["atlas","staff","travel",1,"Rail ticket reimbursement limit is 80 credits."],
+ ["atlas","staff","travel",2,"Rail ticket reimbursement limit is 120 credits."],
+ ["atlas","finance","bonus",1,"Executive bonus payments require controller approval."],
+ ["atlas","staff","return",1,"Return a laptop to the equipment desk within seven days."],
+ ["atlas","staff","leave",1,"Annual leave requests need manager approval."],
+ ["atlas","staff","hotel",1,"Hotel reimbursement limit is 180 credits per night."],
+ ["cedar","staff","travel",1,"Rail ticket reimbursement limit is 300 credits."],
+ ["cedar","staff","leave",1,"Annual leave requests need director approval."]
+]

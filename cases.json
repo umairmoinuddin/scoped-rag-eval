@@ -1,0 +1,18 @@
+[
+ ["atlas","staff","rail ticket reimbursement limit","travel",2],
+ ["cedar","staff","rail ticket reimbursement limit","travel",1],
+ ["atlas","staff","train fare cap","travel",2],
+ ["atlas","staff","lodging cap","hotel",1],
+ ["atlas","staff","hotel reimbursement","hotel",1],
+ ["atlas","staff","return laptop","return",1],
+ ["atlas","staff","vacation approval","leave",1],
+ ["cedar","staff","annual leave approval","leave",1],
+ ["atlas","staff","executive bonus payments",null,null],
+ ["atlas","finance","executive bonus payments","bonus",1],
+ ["atlas","staff","parking expense",null,null],
+ ["atlas","staff","reimbursement limit",null,null],
+ ["cedar","staff","hotel reimbursement",null,null],
+ ["unknown","staff","annual leave",null,null],
+ ["atlas","staff","approval",null,null],
+ ["atlas","staff","rail ticket refund deadline",null,null]
+]

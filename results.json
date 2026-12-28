@@ -1,0 +1,20 @@
+{
+  "baseline": {
+    "cases": 16,
+    "correct": 13,
+    "answered": 6,
+    "answered_when_should_abstain": 0,
+    "errors": [
+      "train fare cap",
+      "lodging cap",
+      "vacation approval"
+    ]
+  },
+  "aliases": {
+    "cases": 16,
+    "correct": 16,
+    "answered": 9,
+    "answered_when_should_abstain": 0,
+    "errors": []
+  }
+}
