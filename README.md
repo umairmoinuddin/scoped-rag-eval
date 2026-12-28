@@ -2,6 +2,8 @@
 
 Atlas reimburses 120 credits for a rail ticket. Cedar reimburses 300. I filter by tenant, revision and role before ranking so that another organization’s policies cannot influence the answer.
 
+![Vocabulary aliases recover three of sixteen decisions](preview.png)
+
 On [16 synthetic questions](cases.json), adding five vocabulary mappings recovered three missed answers. Both versions withheld answers in all seven cases that required abstention. The [retriever](retrieval.py) returns a quoted passage and its revision.
 
 ## Quick start
