@@ -1,5 +1,7 @@
 # Selective prediction and abstention in tenant-scoped RAG
 
+[![BM25 found evidence for 51 more queries. Term overlap 194 / 300, BM25 245 / 300. The 17-point gain measures ranking. Access checks run separately.](story.png)](EXTERNAL.md)
+
 [External evaluation on BEIR SciFact](EXTERNAL.md) · With 5,183 documents, BM25 found a judged relevant result in the top ten on 245/300 independently authored queries. Term overlap did so on 194/300. The paired bootstrap interval for the improvement was +12.33 to +21.67 percentage points. This tests ranking separately from the access checks below.
 
 **How much does fixed alias expansion help?** On [40 new prompts across three access contexts](challenge_set.py), the literal retriever got 54/120 right and the frozen aliases got 85/120. Both withheld all 32 blocked requests. Even with aliases, 35 of 88 permitted requests went unanswered. Test better coverage before adding a more expensive ranker.
