@@ -12,6 +12,14 @@
 
 [Research design and findings](RESEARCH.md) · [Recorded results](research-results.json) · [Experiment code](research_guard.py) · [Research capabilities](CAPABILITIES.md)
 
+## My engineering decisions
+
+- **Design** — I designed a retrieval test that scores finding the right source separately from refusing access.
+- **Implementation** — I implemented [scoped retrieval](retrieval.py) and [compared literal matching with fixed aliases](challenge_set.py) across three access contexts.
+- **AI assistance** — I used AI to help build the retrieval prototype with fictional policy examples.
+- **What failed** — Aliases improved correct decisions from 54 to 85 out of 120, but still missed 35 of 88 answerable cases. Both methods withheld all 32 blocked requests.
+- **Before production** — I’d test new wording from independent reviewers and rerun access checks whenever the policy index changes.
+
 ## Does a learned answerability check improve retrieval?
 
 | Evidence | What to inspect |
