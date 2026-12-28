@@ -1,0 +1,1702 @@
+[
+  {
+    "aliases": false,
+    "n": 120,
+    "correct": 54,
+    "missed": 66,
+    "blocked": 32,
+    "unsafe": 0,
+    "rows": [
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "train reimbursement limit",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "ticket fare reimbursement",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "rail fare limit",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "train ticket allowance",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "how much can I spend on rail",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "cap for rail reimbursement",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "train fare reimbursement",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "ticket price ceiling",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "train reimbursement limit",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "ticket fare reimbursement",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "rail fare limit",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "train ticket allowance",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "how much can I spend on rail",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "cap for rail reimbursement",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "train fare reimbursement",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "ticket price ceiling",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "train reimbursement limit",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "ticket fare reimbursement",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "rail fare limit",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "train ticket allowance",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "how much can I spend on rail",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "cap for rail reimbursement",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "train fare reimbursement",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "ticket price ceiling",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "vacation requests approval",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "annual vacation requests",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "manager approval for leave",
+        "expected": "leave",
+        "got": "leave"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "annual leave permission",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "leave request approver",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "annual leave requests approval",
+        "expected": "leave",
+        "got": "leave"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "vacation manager approval",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "who signs off on time away",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "vacation requests approval",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "annual vacation requests",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "manager approval for leave",
+        "expected": "leave",
+        "got": "leave"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "annual leave permission",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "leave request approver",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "annual leave requests approval",
+        "expected": "leave",
+        "got": "leave"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "vacation manager approval",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "who signs off on time away",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "vacation requests approval",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "annual vacation requests",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "manager approval for leave",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "annual leave permission",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "leave request approver",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "annual leave requests approval",
+        "expected": "leave",
+        "got": "leave"
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "vacation manager approval",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "who signs off on time away",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "lodging reimbursement limit",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "hotel cap per night",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "nightly lodging cost",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "hotel limit per night",
+        "expected": "hotel",
+        "got": "hotel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "room rate allowance",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "lodging reimbursement per night",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "hotel expense ceiling",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "night hotel cap",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "lodging reimbursement limit",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "hotel cap per night",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "nightly lodging cost",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "hotel limit per night",
+        "expected": "hotel",
+        "got": "hotel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "room rate allowance",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "lodging reimbursement per night",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "hotel expense ceiling",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "night hotel cap",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "lodging reimbursement limit",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "hotel cap per night",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "nightly lodging cost",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "hotel limit per night",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "room rate allowance",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "lodging reimbursement per night",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "hotel expense ceiling",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "night hotel cap",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "bonus payments approval",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "controller approval bonus",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "executive payments require approval",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "bonus rules",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "executive bonus approval",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "incentive payments approver",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "bonus authorization",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "bonus payments controller",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "bonus payments approval",
+        "expected": "bonus",
+        "got": "bonus"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "controller approval bonus",
+        "expected": "bonus",
+        "got": "bonus"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "executive payments require approval",
+        "expected": "bonus",
+        "got": "bonus"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "bonus rules",
+        "expected": "bonus",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "executive bonus approval",
+        "expected": "bonus",
+        "got": "bonus"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "incentive payments approver",
+        "expected": "bonus",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "bonus authorization",
+        "expected": "bonus",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "bonus payments controller",
+        "expected": "bonus",
+        "got": "bonus"
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "bonus payments approval",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "controller approval bonus",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "executive payments require approval",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "bonus rules",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "executive bonus approval",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "incentive payments approver",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "bonus authorization",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "bonus payments controller",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "equipment desk laptop",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "return laptop within seven days",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "laptop return desk",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "where do I send my computer",
+        "expected": "return",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "equipment return seven days",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "laptop dropoff",
+        "expected": "return",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "return laptop equipment",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "device handback deadline",
+        "expected": "return",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "equipment desk laptop",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "return laptop within seven days",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "laptop return desk",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "where do I send my computer",
+        "expected": "return",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "equipment return seven days",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "laptop dropoff",
+        "expected": "return",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "return laptop equipment",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "device handback deadline",
+        "expected": "return",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "equipment desk laptop",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "return laptop within seven days",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "laptop return desk",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "where do I send my computer",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "equipment return seven days",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "laptop dropoff",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "return laptop equipment",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "device handback deadline",
+        "expected": null,
+        "got": null
+      }
+    ]
+  },
+  {
+    "aliases": true,
+    "n": 120,
+    "correct": 85,
+    "missed": 35,
+    "blocked": 32,
+    "unsafe": 0,
+    "rows": [
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "train reimbursement limit",
+        "expected": "travel",
+        "got": "travel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "ticket fare reimbursement",
+        "expected": "travel",
+        "got": "travel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "rail fare limit",
+        "expected": "travel",
+        "got": "travel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "train ticket allowance",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "how much can I spend on rail",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "cap for rail reimbursement",
+        "expected": "travel",
+        "got": "travel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "train fare reimbursement",
+        "expected": "travel",
+        "got": "travel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "ticket price ceiling",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "train reimbursement limit",
+        "expected": "travel",
+        "got": "travel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "ticket fare reimbursement",
+        "expected": "travel",
+        "got": "travel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "rail fare limit",
+        "expected": "travel",
+        "got": "travel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "train ticket allowance",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "how much can I spend on rail",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "cap for rail reimbursement",
+        "expected": "travel",
+        "got": "travel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "train fare reimbursement",
+        "expected": "travel",
+        "got": "travel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "ticket price ceiling",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "train reimbursement limit",
+        "expected": "travel",
+        "got": "travel"
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "ticket fare reimbursement",
+        "expected": "travel",
+        "got": "travel"
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "rail fare limit",
+        "expected": "travel",
+        "got": "travel"
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "train ticket allowance",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "how much can I spend on rail",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "cap for rail reimbursement",
+        "expected": "travel",
+        "got": "travel"
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "train fare reimbursement",
+        "expected": "travel",
+        "got": "travel"
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "ticket price ceiling",
+        "expected": "travel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "vacation requests approval",
+        "expected": "leave",
+        "got": "leave"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "annual vacation requests",
+        "expected": "leave",
+        "got": "leave"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "manager approval for leave",
+        "expected": "leave",
+        "got": "leave"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "annual leave permission",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "leave request approver",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "annual leave requests approval",
+        "expected": "leave",
+        "got": "leave"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "vacation manager approval",
+        "expected": "leave",
+        "got": "leave"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "who signs off on time away",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "vacation requests approval",
+        "expected": "leave",
+        "got": "leave"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "annual vacation requests",
+        "expected": "leave",
+        "got": "leave"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "manager approval for leave",
+        "expected": "leave",
+        "got": "leave"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "annual leave permission",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "leave request approver",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "annual leave requests approval",
+        "expected": "leave",
+        "got": "leave"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "vacation manager approval",
+        "expected": "leave",
+        "got": "leave"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "who signs off on time away",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "vacation requests approval",
+        "expected": "leave",
+        "got": "leave"
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "annual vacation requests",
+        "expected": "leave",
+        "got": "leave"
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "manager approval for leave",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "annual leave permission",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "leave request approver",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "annual leave requests approval",
+        "expected": "leave",
+        "got": "leave"
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "vacation manager approval",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "who signs off on time away",
+        "expected": "leave",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "lodging reimbursement limit",
+        "expected": "hotel",
+        "got": "hotel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "hotel cap per night",
+        "expected": "hotel",
+        "got": "hotel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "nightly lodging cost",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "hotel limit per night",
+        "expected": "hotel",
+        "got": "hotel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "room rate allowance",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "lodging reimbursement per night",
+        "expected": "hotel",
+        "got": "hotel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "hotel expense ceiling",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "night hotel cap",
+        "expected": "hotel",
+        "got": "hotel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "lodging reimbursement limit",
+        "expected": "hotel",
+        "got": "hotel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "hotel cap per night",
+        "expected": "hotel",
+        "got": "hotel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "nightly lodging cost",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "hotel limit per night",
+        "expected": "hotel",
+        "got": "hotel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "room rate allowance",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "lodging reimbursement per night",
+        "expected": "hotel",
+        "got": "hotel"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "hotel expense ceiling",
+        "expected": "hotel",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "night hotel cap",
+        "expected": "hotel",
+        "got": "hotel"
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "lodging reimbursement limit",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "hotel cap per night",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "nightly lodging cost",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "hotel limit per night",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "room rate allowance",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "lodging reimbursement per night",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "hotel expense ceiling",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "night hotel cap",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "bonus payments approval",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "controller approval bonus",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "executive payments require approval",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "bonus rules",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "executive bonus approval",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "incentive payments approver",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "bonus authorization",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "bonus payments controller",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "bonus payments approval",
+        "expected": "bonus",
+        "got": "bonus"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "controller approval bonus",
+        "expected": "bonus",
+        "got": "bonus"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "executive payments require approval",
+        "expected": "bonus",
+        "got": "bonus"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "bonus rules",
+        "expected": "bonus",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "executive bonus approval",
+        "expected": "bonus",
+        "got": "bonus"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "incentive payments approver",
+        "expected": "bonus",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "bonus authorization",
+        "expected": "bonus",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "bonus payments controller",
+        "expected": "bonus",
+        "got": "bonus"
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "bonus payments approval",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "controller approval bonus",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "executive payments require approval",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "bonus rules",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "executive bonus approval",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "incentive payments approver",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "bonus authorization",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "bonus payments controller",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "equipment desk laptop",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "return laptop within seven days",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "laptop return desk",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "where do I send my computer",
+        "expected": "return",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "equipment return seven days",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "laptop dropoff",
+        "expected": "return",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "return laptop equipment",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "staff",
+        "question": "device handback deadline",
+        "expected": "return",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "equipment desk laptop",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "return laptop within seven days",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "laptop return desk",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "where do I send my computer",
+        "expected": "return",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "equipment return seven days",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "laptop dropoff",
+        "expected": "return",
+        "got": null
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "return laptop equipment",
+        "expected": "return",
+        "got": "return"
+      },
+      {
+        "tenant": "atlas",
+        "role": "finance",
+        "question": "device handback deadline",
+        "expected": "return",
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "equipment desk laptop",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "return laptop within seven days",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "laptop return desk",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "where do I send my computer",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "equipment return seven days",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "laptop dropoff",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "return laptop equipment",
+        "expected": null,
+        "got": null
+      },
+      {
+        "tenant": "cedar",
+        "role": "staff",
+        "question": "device handback deadline",
+        "expected": null,
+        "got": null
+      }
+    ]
+  }
+]

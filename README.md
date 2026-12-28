@@ -1,5 +1,9 @@
 # Selective prediction and abstention in tenant-scoped RAG
 
+**How much does fixed alias expansion help?** On [40 new prompts across three access contexts](challenge_set.py), the literal retriever got 54/120 right and the frozen aliases got 85/120. Both withheld all 32 blocked requests. Even with aliases, 35 of 88 permitted requests went unanswered. Test better coverage before adding a more expensive ranker.
+
+[Per-question outcomes](challenge-set.json) · Run `python challenge_set.py > observed.json`. This follow-up scores source selection and abstention. The original suite below also checks revision. The 120 decisions share 40 synthetic prompts and five topics.
+
 **When should a retrieval assistant withhold an answer?** A learned classifier answered two ambiguous questions in every run. Requiring the existing retriever to confirm an eligible passage prevented both errors on the 16-case fixture.
 
 [Research design and findings](RESEARCH.md) · [Recorded results](research-results.json) · [Experiment code](research_guard.py) · [Research capabilities](CAPABILITIES.md)
