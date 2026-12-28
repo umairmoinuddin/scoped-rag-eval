@@ -4,6 +4,31 @@
 
 [Research design and findings](RESEARCH.md) · [Recorded results](research-results.json) · [Experiment code](research_guard.py) · [Research capabilities](CAPABILITIES.md)
 
+## Does a learned answerability check improve retrieval?
+
+| Evidence | What to inspect |
+|---|---|
+| Source code | [Retriever](retrieval.py), [ranking experiment](ranking.py) and [guard](research_guard.py) |
+| Reproducible experiment | [Run the comparison](evidence.py) and inspect its [recorded output](evidence.json). |
+| Baseline | Literal retrieval scored 13/16. Domain aliases alone reached 16/16. Reranking and the guarded classifier each tied that simpler method. |
+| Measured failure | Each standalone classifier run would answer two ambiguous requests. The guard withheld both. These are synthetic decisions, with no observed disclosure. |
+| Architectural decision | Filter by tenant, role and current revision before ranking. Retain the alias baseline until another method improves results on independent questions. |
+| Deployment evidence | [Local startup test](test_evidence.py) and [GitHub Actions runs](https://github.com/umairmoinuddin/scoped-rag-eval/actions/workflows/check.yml?query=branch%3Amain). No production deployment is claimed. |
+
+<details>
+<summary>Reproduce the result with Python 3.12 and the standard library</summary>
+
+```sh
+python evidence.py
+python -m unittest -v test_evidence
+```
+
+Rerun retrieval and ranking, compare recorded decisions before and after the guard, then revoke staff access to a policy and check that it disappears.
+
+The test copies only the listed source files and fixtures into a temporary directory, starts a separate Python process with site packages disabled and compares its output with the recorded JSON. The staged process runs with local fixture files. It does not exercise a production index, identity provider or downstream generative model.
+
+</details>
+
 ## Prompt injection testing
 
 [Direct and indirect tests](test_prompt_injection.py) check what happens when instructions appear in a question or a retrieved passage. Ineligible passages cannot affect the selected answer in these cases. An eligible passage can still contain instructions. The retriever returns a quotation, so any downstream model must treat that quotation as untrusted data.

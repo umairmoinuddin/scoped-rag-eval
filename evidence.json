@@ -1,0 +1,28 @@
+{
+  "alias_correct": 16,
+  "answerable": 9,
+  "answers": 9,
+  "baseline_correct": 13,
+  "cases": 16,
+  "correct": 16,
+  "errors_before_and_after_guard": [
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "exact_quotes": 9,
+  "mrr": 1.0,
+  "ndcg_at_3": 1.0,
+  "recall_at_3": 1.0,
+  "revoked_policy_hidden": true,
+  "unexpected_releases": 0
+}

@@ -6,7 +6,7 @@ Run `python -m unittest test_prompt_injection`. The suite checks three requests,
 
 ## Deterministic and model-based graders
 
-The [retrieval guard](research_guard.py) checks document identity and revision. The [companion grader comparison](https://github.com/umairmoinuddin/snowflake-incident-investigator/blob/research/agent-evaluation/RESEARCH.md) shows why a model score alone is insufficient. Human-in-the-loop evaluation should examine inappropriate answers separately from missed answers.
+The [retrieval guard](research_guard.py) checks document identity and revision. The [companion grader comparison](https://github.com/umairmoinuddin/snowflake-incident-investigator/blob/main/RESEARCH.md) shows why a model score alone is insufficient. Human-in-the-loop evaluation should examine inappropriate answers separately from missed answers.
 
 [Project evidence and related studies](CAPABILITIES.md)
 
@@ -28,7 +28,7 @@ The neural stage added no measured accuracy over the retriever alone. I would re
 
 ## Reproduce the study
 
-Use the matching research versions of the six repositories listed in the [evaluation platform](https://github.com/umairmoinuddin/applied-ai-evaluation-platform/tree/research/agent-evaluation). From the platform root, install the dependencies in `acceleration/requirements.txt` with Python 3.12. Place all six checkouts under one parent directory.
+Use the default branches of the six repositories listed in the [evaluation platform](https://github.com/umairmoinuddin/applied-ai-evaluation-platform). From the platform root, install the dependencies in `acceleration/requirements.txt` with Python 3.12. Place all six checkouts under one parent directory.
 
 ```sh
 python acceleration/run.py .. runs/fixed --age-days 15 --approved-simulation
