@@ -44,3 +44,13 @@ For deployment, bind identity server-side, enforce tenant scope at storage, test
 ## Project notes
 
 An independent prototype by [Umair Moinuddin](https://github.com/umairmoinuddin) using synthetic data. [Implementation background](ORIGIN.md)
+
+## Does a more expensive ranker earn its place?
+
+[The alternative ranker](ranking.py) combines weighted word overlap and character trigrams using reciprocal rank fusion. It reranks for term coverage and withholds ambiguous matches. Authorization and revision selection run before lookup. The bounded index key includes tenant, role and the visible revision snapshot. It stores synthetic document terms in process, never caller questions or answers. A revoked revision stops matching. Old entries can remain in memory until eviction.
+
+Run `python evaluation.py` to compare this experiment with literal and alias retrieval. Nine cases have exactly one relevant document. Recall@3, MRR and nDCG@3 all reach 1.0 on those nine. The other seven require abstention. Each returned quote must match the source and revision exactly. The original alias method already solved all 16 cases, so these results do not establish a quality advantage.
+
+Run `python benchmark.py` to alternate 1,024 indexed and 1,024 uncached lookups on the same inputs. [The local sample](cache-latency.json) measures the two paths through the alternative ranker in microseconds. The benchmark fails on any change to retrieved candidates or answers. Keep the simple alias method as the default until broader evaluations favor a change.
+
+[Compare the five project evaluations and remaining gaps](https://github.com/umairmoinuddin/applied-ai-evaluation-platform).
