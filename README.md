@@ -41,4 +41,4 @@ For deployment, bind identity server-side, enforce tenant scope at storage, test
 
 ## Project notes
 
-An independent, AI-assisted prototype by [Umair Moinuddin](https://github.com/umairmoinuddin) using synthetic data. [Implementation background](ORIGIN.md)
+An independent prototype by [Umair Moinuddin](https://github.com/umairmoinuddin) using synthetic data. [Implementation background](ORIGIN.md)
